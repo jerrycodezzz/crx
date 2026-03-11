@@ -1,0 +1,12 @@
+.typography-specimen {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: 'Pretendard Variable', Pretendard, system-ui, sans-serif;
+}
+
+.typography-specimen__row {
+  margin: 0;
+  line-height: 1.6;
+  color: #010101;
+}

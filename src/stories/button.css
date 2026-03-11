@@ -1,0 +1,87 @@
+.storybook-button {
+  display: inline-block;
+  cursor: pointer;
+  border: 0;
+  border-radius: 3em;
+  font-weight: 700;
+  line-height: 1;
+  font-family: 'Pretendard', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.storybook-button--primary {
+  background-color: #4D89EA;
+  border: 1px solid #4D89EA;
+  color: #FFFFFF;
+  font-weight: regular;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+}
+
+.storybook-button--primary:hover {
+  opacity: 0.8;
+}
+
+.storybook-button--secondary {
+  background-color: #FF4032;
+  border: 1px solid #FF4032;
+  color: #FFFFFF;
+  font-weight: regular;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+}
+
+.storybook-button--secondary:hover {
+  opacity: 0.8;
+}
+
+.storybook-button--primary-outline {
+  background-color: transparent;
+  border: 1px solid #4D89EA;
+  color: #4D89EA;
+  font-weight: regular;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.storybook-button--primary-outline:hover {
+  background-color: rgba(77, 137, 234, 0.1);
+}
+
+.storybook-button--secondary-outline {
+  background-color: transparent;
+  border: 1px solid #FF4032;
+  color: #FF4032;
+  font-weight: regular;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.storybook-button--secondary-outline:hover {
+  background-color: rgba(255, 64, 50, 0.1);
+}
+
+
+.storybook-button--xs {
+  padding: 6px 12px;
+  font-size: 11px;
+}
+
+.storybook-button--sm {
+  padding: 10px 16px;
+  font-size: 12px;
+}
+
+.storybook-button--md {
+  padding: 11px 20px;
+  font-size: 14px;
+}
+
+.storybook-button--lg {
+  padding: 12px 24px;
+  font-size: 16px;
+}
+
+.storybook-button--xl {
+  padding: 16px 32px;
+  font-size: 18px;
+}
